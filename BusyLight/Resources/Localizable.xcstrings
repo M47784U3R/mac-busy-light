@@ -1,0 +1,411 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "status.busy.auto" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Besetzt (Automatik)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Busy (Auto)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ocupado (Auto)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Occupé (Auto)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Occupato (Auto)" } }
+      }
+    },
+    "status.free.auto" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Frei (Automatik)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Free (Auto)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Libre (Auto)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Libre (Auto)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Libero (Auto)" } }
+      }
+    },
+    "status.busy.manual" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Besetzt (Manuell)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Busy (Manual)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ocupado (Manual)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Occupé (Manuel)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Occupato (Manuale)" } }
+      }
+    },
+    "status.free.manual" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Frei (Manuell)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Free (Manual)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Libre (Manual)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Libre (Manuel)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Libero (Manuale)" } }
+      }
+    },
+    "status.error.prefix" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzter Fehler: %@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Last error: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Último error: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dernière erreur : %@" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Ultimo errore: %@" } }
+      }
+    },
+    "menu.autoDetection" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Automatische Erkennung" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Automatic Detection" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detección automática" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détection automatique" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Rilevamento automatico" } }
+      }
+    },
+    "menu.setRed" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rot setzen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Set Red" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Poner en rojo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mettre en rouge" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Imposta rosso" } }
+      }
+    },
+    "menu.setGreen" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grün setzen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Set Green" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Poner en verde" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mettre en vert" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Imposta verde" } }
+      }
+    },
+    "menu.setAway" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abwesend setzen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Set Away" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Poner como ausente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Définir absent" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Imposta assente" } }
+      }
+    },
+    "menu.activate" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Licht einschalten" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Turn Light On" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encender luz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Allumer la lumière" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Accendi luce" } }
+      }
+    },
+    "menu.deactivate" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Licht ausschalten" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Turn Light Off" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Apagar luz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Éteindre la lumière" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Spegni luce" } }
+      }
+    },
+    "menu.backToAuto" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zurück zu Automatik" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Back to Auto" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Volver a automático" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Retour à l'automatique" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Torna ad automatico" } }
+      }
+    },
+    "menu.settings" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen…" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages…" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Impostazioni…" } }
+      }
+    },
+    "menu.launchAtLogin" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beim Login starten" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Launch at Login" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar al arrancar sesión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lancer à la connexion" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Avvia all'accesso" } }
+      }
+    },
+    "menu.quit" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beenden" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Quit" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Salir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Quitter" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Esci" } }
+      }
+    },
+    "settings.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Impostazioni" } }
+      }
+    },
+    "settings.endpoints" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Endpunkte" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Endpoints" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Endpoints" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Points de terminaison" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Endpoint" } }
+      }
+    },
+    "settings.redUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rot-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Red URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL Rojo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL Rouge" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL Rosso" } }
+      }
+    },
+    "settings.greenUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grün-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Green URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL Verde" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL Vert" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL Verde" } }
+      }
+    },
+    "settings.activateUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Activate-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Activate URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL de activación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL d'activation" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL di attivazione" } }
+      }
+    },
+    "settings.deactivateUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Deactivate-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Deactivate URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL de desactivación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL de désactivation" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL di disattivazione" } }
+      }
+    },
+    "settings.awayUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abwesend-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Away URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL de ausente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL d'absence" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL assente" } }
+      }
+    },
+    "settings.invalidUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ungültige URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Invalid URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL no válida" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL invalide" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL non valido" } }
+      }
+    },
+    "settings.development" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwicklung" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Development" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desarrollo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Développement" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Sviluppo" } }
+      }
+    },
+    "settings.log" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Protokoll" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Log" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Journal" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Registro" } }
+      }
+    },
+    "settings.clearLog" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clear" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Cancella" } }
+      }
+    },
+    "settings.statusUrl" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Status-URL" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Status URL" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "URL de estado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "URL de statut" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "URL di stato" } }
+      }
+    },
+    "settings.polling" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Statusabfrage" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Status Polling" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consulta de estado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interrogation du statut" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Interrogazione dello stato" } }
+      }
+    },
+    "settings.pollInterval" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abfrageintervall (Sek.)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Poll interval (sec)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Intervalo de consulta (seg.)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Intervalle d'interrogation (sec.)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Intervallo di interrogazione (sec.)" } }
+      }
+    },
+    "settings.method" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Methode" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Method" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Método" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Méthode" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Metodo" } }
+      }
+    },
+    "settings.body" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Body (optional)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Body (optional)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuerpo (opcional)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Corps (facultatif)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Corpo (opzionale)" } }
+      }
+    },
+    "settings.debounce" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entprellung" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Debounce" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Antirrebote" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Anti-rebond" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Debounce" } }
+      }
+    },
+    "settings.redDelay" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rot-Verzögerung (Sek.)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Red delay (sec)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Retraso rojo (seg.)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Délai rouge (sec.)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Ritardo rosso (sec.)" } }
+      }
+    },
+    "settings.greenDelay" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grün-Verzögerung (Sek.)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Green delay (sec)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Retraso verde (seg.)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Délai vert (sec.)" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Ritardo verde (sec.)" } }
+      }
+    },
+    "settings.general" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "General" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "General" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Général" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Generale" } }
+      }
+    },
+    "settings.language" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sprache" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Idioma" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Langue" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Lingua" } }
+      }
+    },
+    "language.system" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "System" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Système" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Sistema" } }
+      }
+    },
+    "language.de" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Deutsch" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "German" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alemán" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Allemand" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Tedesco" } }
+      }
+    },
+    "language.en" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Englisch" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "English" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Inglés" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Anglais" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Inglese" } }
+      }
+    },
+    "language.es" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spanisch" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Spanish" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Español" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Espagnol" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Spagnolo" } }
+      }
+    },
+    "language.it" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Italienisch" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Italian" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Italiano" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Italien" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Italiano" } }
+      }
+    },
+    "language.fr" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Französisch" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "French" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Francés" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Français" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Francese" } }
+      }
+    },
+    "about.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Über" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acerca de" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "À propos" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Informazioni" } }
+      }
+    },
+    "about.copyright" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 by Ministry of Code" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 by Ministry of Code" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 by Ministry of Code" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 by Ministry of Code" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "© 2026 by Ministry of Code" } }
+      }
+    },
+    "menu.about" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Über Busy Light" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About Busy Light" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acerca de Busy Light" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "À propos de Busy Light" } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Informazioni su Busy Light" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
