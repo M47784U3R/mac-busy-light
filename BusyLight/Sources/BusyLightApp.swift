@@ -56,22 +56,43 @@ struct BusyLightApp: App {
         switch appState.iconState {
         case .red: return .systemRed
         case .green: return .systemGreen
-        case .blue: return .systemBlue
+        case .blue: return .systemYellow // "away"
         case .gray: return .systemGray
         case .unknown: return appState.isBusy ? .systemRed : .systemGreen
         }
     }
 
-    /// Menu bar images render as monochrome "template" images by default —
-    /// SwiftUI's `.foregroundStyle` doesn't override that for a
-    /// `MenuBarExtra` label. Building a non-template `NSImage` directly is
-    /// the only way to get an actual colored dot in the menu bar.
+    /// Draws a rectangular "ON AIR" studio-light badge instead of using an SF
+    /// Symbol — menu bar images render as monochrome "template" images by
+    /// default and SwiftUI's `.foregroundStyle` can't override that, so this
+    /// paints a real colored badge directly.
     private var statusImage: NSImage {
-        let config = NSImage.SymbolConfiguration(pointSize: 14, weight: .regular)
-            .applying(NSImage.SymbolConfiguration(paletteColors: [statusColor]))
-        let image = NSImage(systemSymbolName: "lightbulb.fill", accessibilityDescription: "Busy Light")?
-            .withSymbolConfiguration(config) ?? NSImage()
+        let size = NSSize(width: 46, height: 18)
+        let image = NSImage(size: size)
+        image.lockFocus()
+        let rect = NSRect(origin: .zero, size: size).insetBy(dx: 1, dy: 1)
+        statusColor.setFill()
+        NSBezierPath(roundedRect: rect, xRadius: 3, yRadius: 3).fill()
+        let paragraph = NSMutableParagraphStyle()
+        paragraph.alignment = .center
+        let attrs: [NSAttributedString.Key: Any] = [
+            .font: NSFont.systemFont(ofSize: 9, weight: .bold),
+            .foregroundColor: textColor(on: statusColor),
+            .paragraphStyle: paragraph
+        ]
+        let text = "ON AIR" as NSString
+        let textHeight = text.size(withAttributes: attrs).height
+        text.draw(in: NSRect(x: 0, y: (size.height - textHeight) / 2, width: size.width, height: textHeight), withAttributes: attrs)
+        image.unlockFocus()
         image.isTemplate = false
         return image
+    }
+
+    /// Picks readable text color for a badge background — dark text on light
+    /// backgrounds (e.g. yellow), light text on dark ones (e.g. red/gray).
+    private func textColor(on background: NSColor) -> NSColor {
+        let rgb = background.usingColorSpace(.deviceRGB) ?? .white
+        let luminance = 0.299 * rgb.redComponent + 0.587 * rgb.greenComponent + 0.114 * rgb.blueComponent
+        return luminance > 0.6 ? .black : .white
     }
 }
