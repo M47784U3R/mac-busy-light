@@ -22,6 +22,7 @@ struct SettingsView: View {
         }
         .padding()
         .frame(width: 460, height: 420)
+        .background(WindowFrontifier())
     }
 
     private var endpointsTab: some View {
@@ -120,6 +121,24 @@ struct SettingsView: View {
             .border(Color.secondary.opacity(0.3))
         }
     }
+}
+
+/// As a menu bar (.accessory) app, the Settings window can otherwise open
+/// behind other apps' windows instead of on top — bump its level and
+/// activate the app once the window exists.
+private struct WindowFrontifier: NSViewRepresentable {
+    func makeNSView(context: Context) -> NSView {
+        let view = NSView()
+        DispatchQueue.main.async {
+            guard let window = view.window else { return }
+            window.level = .floating
+            NSApp.activate(ignoringOtherApps: true)
+            window.makeKeyAndOrderFront(nil)
+        }
+        return view
+    }
+
+    func updateNSView(_ nsView: NSView, context: Context) {}
 }
 
 /// Shows what the user typed immediately (so partial input while typing
